@@ -1,4 +1,4 @@
-# Fake Product Identification System using QR Code & Blockchain
+p# Fake Product Identification System using QR Code & Blockchain
 
 A complete production-ready system for identifying counterfeit products using QR codes and blockchain technology.
 
